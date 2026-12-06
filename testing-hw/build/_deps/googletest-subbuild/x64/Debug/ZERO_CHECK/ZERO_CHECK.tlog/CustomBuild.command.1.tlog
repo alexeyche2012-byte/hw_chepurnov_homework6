@@ -1,0 +1,10 @@
+^C:\USERS\ASUS\HW_CHEPURNOV_HOMEWORK6\TESTING-HW\BUILD\_DEPS\GOOGLETEST-SUBBUILD\CMAKEFILES\98115C4B81EC6A1EEC273D04B09A217F\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Asus/hw_chepurnov_homework6/testing-hw/build/_deps/googletest-subbuild -BC:/Users/Asus/hw_chepurnov_homework6/testing-hw/build/_deps/googletest-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Asus/hw_chepurnov_homework6/testing-hw/build/_deps/googletest-subbuild/googletest-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

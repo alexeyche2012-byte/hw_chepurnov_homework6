@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Asus\hw_chepurnov_homework6\testing-hw\build\_deps\googletest-subbuild\CMakeFiles\de39a6f2288f67103c7fc05b35815e8b\googletest-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Asus\hw_chepurnov_homework6\testing-hw\build\_deps\googletest-subbuild\CMakeFiles\de39a6f2288f67103c7fc05b35815e8b\googletest-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Asus\hw_chepurnov_homework6\testing-hw\build\_deps\googletest-subbuild\CMakeFiles\de39a6f2288f67103c7fc05b35815e8b\googletest-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Asus\hw_chepurnov_homework6\testing-hw\build\_deps\googletest-subbuild\CMakeFiles\de39a6f2288f67103c7fc05b35815e8b\googletest-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Asus\hw_chepurnov_homework6\testing-hw\build\_deps\googletest-subbuild\CMakeFiles\de39a6f2288f67103c7fc05b35815e8b\googletest-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Asus\hw_chepurnov_homework6\testing-hw\build\_deps\googletest-subbuild\CMakeFiles\de39a6f2288f67103c7fc05b35815e8b\googletest-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Asus\hw_chepurnov_homework6\testing-hw\build\_deps\googletest-subbuild\CMakeFiles\de39a6f2288f67103c7fc05b35815e8b\googletest-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Asus\hw_chepurnov_homework6\testing-hw\build\_deps\googletest-subbuild\CMakeFiles\de39a6f2288f67103c7fc05b35815e8b\googletest-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Asus\hw_chepurnov_homework6\testing-hw\build\_deps\googletest-subbuild\CMakeFiles\7b15462e76b40ad5e3b7c3cccacc92a0\googletest-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Asus\hw_chepurnov_homework6\testing-hw\build\_deps\googletest-subbuild\CMakeFiles\98115c4b81ec6a1eec273d04b09a217f\googletest-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Asus\hw_chepurnov_homework6\testing-hw\build\_deps\googletest-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Asus\hw_chepurnov_homework6\testing-hw\build\_deps\googletest-subbuild\CMakeFiles\googletest-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{9A89EC8A-2537-3BFA-B6A3-9F0A98A5FC25}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

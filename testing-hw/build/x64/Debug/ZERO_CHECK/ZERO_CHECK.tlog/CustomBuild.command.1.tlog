@@ -1,0 +1,10 @@
+^C:\USERS\ASUS\HW_CHEPURNOV_HOMEWORK6\TESTING-HW\BUILD\CMAKEFILES\771C713E959428AED509C1095A50A787\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Asus/hw_chepurnov_homework6/testing-hw -BC:/Users/Asus/hw_chepurnov_homework6/testing-hw/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Asus/hw_chepurnov_homework6/testing-hw/build/testing_hw.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

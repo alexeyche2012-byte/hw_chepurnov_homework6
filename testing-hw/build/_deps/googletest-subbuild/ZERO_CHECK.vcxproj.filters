@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Asus\hw_chepurnov_homework6\testing-hw\build\_deps\googletest-subbuild\CMakeFiles\98115c4b81ec6a1eec273d04b09a217f\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{9A89EC8A-2537-3BFA-B6A3-9F0A98A5FC25}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
